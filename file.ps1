@@ -376,3 +376,5 @@ try {
 
 # Cleanup
 Remove-Item -Path $TempDir -Recurse -Force -ErrorAction SilentlyContinue
+
+Exit
